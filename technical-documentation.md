@@ -8,13 +8,16 @@
 events: {
     [{
         pageTitle: String,
-        events: [
+        recurringEvents: [
             eventTitle: String,
             eventDescription: String,
-            eventLink: String,
             eventDates: Array
+            eventLink: String,
         ],
-        [...]
+        pastAndUpcomingEvents: [
+            eventTitle: String,
+            eventDates: Array
+            eventLink: String,
     }, {
         ...
     }]
