@@ -21,7 +21,7 @@ Recurring events
 Past events
 ![Past events](https://i.imgur.com/RkJtHmi.png)
 
-### HTML structure 
+### HTML structure
 
 #### Upcoming and past events
 
